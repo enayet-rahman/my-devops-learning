@@ -20,7 +20,7 @@ Example: `ls -a .`
 ### Files and directories
 
 | Command | What it does |
-|
+||---|---|---|
 | `pwd` | Prints the directory I'm in |
 | `ls` | Lists what's in a directory |
 | `cd` | Changes directory |
@@ -33,7 +33,7 @@ Example: `ls -a .`
 ### Reading and searching
 
 | Command | What it does |
-
+|---|---|---|
 | `echo` | Prints text |
 | `cat` | Shows what's in a file |
 | `grep` | Finds lines in a file that match some text |
@@ -42,7 +42,7 @@ Example: `ls -a .`
 ### Other
 
 | Symbol or command | What it does |
-
+|---|---|---|
 | `>` | Sends output to a file, replacing its contents |
 | `>>` | Adds output to the end of a file |
 | `sudo` | Runs a command as the administrator (root) |
