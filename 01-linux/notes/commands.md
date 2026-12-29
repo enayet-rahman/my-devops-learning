@@ -20,7 +20,7 @@ Example: `ls -a .`
 ### Files and directories
 
 | Command | What it does |
-||---|---|---|
+|---|---|---|
 | `pwd` | Prints the directory I'm in |
 | `ls` | Lists what's in a directory |
 | `cd` | Changes directory |
